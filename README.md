@@ -47,33 +47,27 @@ Python implementation and numerical experiments.
 
 ## Associated Paper
 
-Olaoluwa Ogunleye, Guangming Yao, Jianhua Zhang, and Manh Bui.
-*A Homotopy Framework for Constrained Multiobjective
-Optimization* (2026).
+Olaoluwa Ogunleye, Guangming Yao, Jianhua Zhang, and Manh Bui. *A Homotopy Framework for Constrained Multiobjective Optimization*.
 
-**Publication status:** Accepted for publication.
+Accepted for publication in **Mathematical Methods of Operations Research**.
 
 **Preprint:** https://arxiv.org/abs/2605.00003
 
 ## Citation
 
-If you use this repository in your research, please cite
-the associated paper.
+If you use this repository in your research, please cite:
 
 ```bibtex
-@misc{ogunleye2026homotopy,
-  author        = {Ogunleye, Olaoluwa and Yao, Guangming and
-                   Zhang, Jianhua and Bui, Manh},
-  title         = {A Homotopy Framework for Constrained
-                   Multiobjective Optimization},
-  year          = {2026},
-  eprint        = {2605.00003},
-  archivePrefix = {arXiv},
-  primaryClass  = {math.OC},
-  doi           = {10.48550/arXiv.2605.00003},
-  url           = {https://arxiv.org/abs/2605.00003}
+@article{ogunleye2026homotopy,
+  author  = {Ogunleye, Olaoluwa and Yao, Guangming and
+             Zhang, Jianhua and Bui, Manh},
+  title   = {A Homotopy Framework for Constrained
+             Multiobjective Optimization},
+  journal = {Mathematical Methods of Operations Research},
+  year    = {2026},
+  note    = {Accepted for publication},
+  url     = {https://arxiv.org/abs/2605.00003}
 }
 ```
 
-The citation will be updated when the final journal
-publication details become available.
+The final publication details will be updated when available.
